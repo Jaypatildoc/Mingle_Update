@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Allow all bots to access all content
+# If you need to block specific directories in the future, add Disallow rules here
